@@ -17,10 +17,10 @@ order
 
 type
 * id INT
-* name
-* photo
-* default_price
-* description
+* name VARCHAR(255)
+* photo VARCHAR(255)
+* default_price INT
+* description TEXT
 
 apple_cupboard
 * id INT
