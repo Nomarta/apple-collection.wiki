@@ -12,3 +12,4 @@ Otwórz terminal, używając `cd` przejść do folderu projektu, a następnie: <
 ### Start aplikacji<br/>
 Otwórz terminal, używając `cd` przejść do folderu projektu, a następnie: <br/>
 `node apple-collection-controller.js`
+Później w przeglądarce w pasku adresu wpisujesz: `localhost` i powinna się wyświetlić strona główna
