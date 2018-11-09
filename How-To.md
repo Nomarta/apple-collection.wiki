@@ -14,9 +14,8 @@ Otwórz terminal, używając `cd` przejść do folderu projektu, a następnie: <
 `node apple-collection-controller.js`
 Później w przeglądarce w pasku adresu wpisujemy: `localhost` i powinna się wyświetlić strona główna
 
-### Problemy z node <br/>
-Przykład:<br/>
-W pliku apple-collection-controller.js na samej górze znajduje się linia:<br/>
+### node.js "Cannot find module" <br/>
+Przykład: w pliku apple-collection-controller.js na samej górze znajduje się linia:<br/>
 `const mysql = require('mysql');`<br/>
 Oznacza to, że chcemy skorzystać z zewnętrzenj biblioteki 'mysql', którą najpierw trzeba zainstalować. Jeżeli nie będzie zainstalowana, podczas uruchamiania programu pojawi się mniej więcej taki błąd: <br/>
 `"Cannot find module mysql"` <br/>
